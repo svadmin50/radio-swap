@@ -1,0 +1,13 @@
+# user data - never commit (huge and/or copyrighted)
+backup/
+Songs/
+cache/
+dist/
+build/
+__pycache__/
+*.pyc
+*.partial
+last_run_log.txt
+step1_progress.txt
+Station Guide.txt
+*.exe
